@@ -33,7 +33,7 @@ body {
 /* SECTION 2: HEADER */
 #header {
   padding: 55px 5%;
-  background: linear-gradient(135deg, #100a35 0%, #25105a 30%, #4338ca 60%, #a855f7 85%, #06b6d4 100%);
+  background: linear-gradient(135deg, #100a35 0%, #25105a 30%, #4338ca 60%, #a855f7 85%, #06b6d4 100%) !important;
   border-bottom: 1px solid rgba(255, 255, 255, 0.12);
   position: relative;
   overflow: hidden;
@@ -245,20 +245,20 @@ section.content-section {
 
 /* FITUR 2: SECTION SKILLS & TOOLS */
 #skills {
-  background: linear-gradient(135deg, #100a35 0%, #25105a 30%, #4338ca 60%, #a855f7 85%, #06b6d4 100%);
+  background: linear-gradient(135deg, #100a35 0%, #25105a 30%, #4338ca 60%, #a855f7 85%, #06b6d4 100%) !important;
   border-top: 1px solid rgba(255, 255, 255, 0.12);
 }
 #skills .section-title {
-  color: #ffffff;
+  color: #ffffff !important;
 }
 #skills .section-subtitle {
-  color: #e2e8f0;
+  color: #e2e8f0 !important;
 }
 .skills-grid { text-align: left; }
 .skill-card {
   height: 100%;
-  background: rgba(255, 255, 255, 0.08);
-  border: 1px solid rgba(255, 255, 255, 0.15);
+  background: rgba(255, 255, 255, 0.08) !important;
+  border: 1px solid rgba(255, 255, 255, 0.15) !important;
   border-radius: 12px;
   padding: 18px 20px;
   transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1),
@@ -267,8 +267,8 @@ section.content-section {
               background-color 0.35s ease;
 }
 .skill-card:hover {
-  border-color: rgba(255, 255, 255, 0.4);
-  background: rgba(255, 255, 255, 0.14);
+  border-color: rgba(255, 255, 255, 0.4) !important;
+  background: rgba(255, 255, 255, 0.14) !important;
   transform: perspective(700px) rotateX(3deg) translateY(-5px);
   box-shadow: 0 14px 26px rgba(108, 126, 242, 0.25);
 }
@@ -279,28 +279,28 @@ section.content-section {
   margin-bottom: 10px;
   font-weight: 700;
   font-size: 15px;
-  color: #ffffff;
+  color: #ffffff !important;
 }
 .skill-level {
   font-size: 12px;
   font-weight: 700;
-  color: #67e8f9;
-  background: rgba(103, 232, 249, 0.15);
+  color: #67e8f9 !important;
+  background: rgba(103, 232, 249, 0.15) !important;
   padding: 3px 10px;
   border-radius: 20px;
-  border: 1px solid rgba(103, 232, 249, 0.25);
+  border: 1px solid rgba(103, 232, 249, 0.25) !important;
 }
 .skill-bar {
   width: 100%;
   height: 8px;
-  background: rgba(255, 255, 255, 0.15);
+  background: rgba(255, 255, 255, 0.15) !important;
   border-radius: 99px;
   overflow: hidden;
 }
 .skill-fill {
   height: 100%;
   border-radius: 99px;
-  background: linear-gradient(90deg, #38bdf8, #a855f7);
+  background: linear-gradient(90deg, #38bdf8, #a855f7) !important;
   transition: width 1s ease;
 }
 
