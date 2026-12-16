@@ -244,22 +244,33 @@ section.content-section {
 }
 
 /* FITUR 2: SECTION SKILLS & TOOLS */
-#skills { background: #fafbfe; }
+#skills {
+  background: linear-gradient(135deg, #100a35 0%, #25105a 30%, #4338ca 60%, #a855f7 85%, #06b6d4 100%);
+  border-top: 1px solid rgba(255, 255, 255, 0.12);
+}
+#skills .section-title {
+  color: #ffffff;
+}
+#skills .section-subtitle {
+  color: #e2e8f0;
+}
 .skills-grid { text-align: left; }
 .skill-card {
   height: 100%;
-  background: #ffffff;
-  border: 1px solid #e3e7f3;
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.15);
   border-radius: 12px;
   padding: 18px 20px;
   transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1),
               box-shadow 0.35s ease,
-              border-color 0.35s ease;
+              border-color 0.35s ease,
+              background-color 0.35s ease;
 }
 .skill-card:hover {
-  border-color: #c5cff7;
+  border-color: rgba(255, 255, 255, 0.4);
+  background: rgba(255, 255, 255, 0.14);
   transform: perspective(700px) rotateX(3deg) translateY(-5px);
-  box-shadow: 0 14px 26px rgba(67, 85, 213, 0.13);
+  box-shadow: 0 14px 26px rgba(108, 126, 242, 0.25);
 }
 .skill-header {
   display: flex;
@@ -268,27 +279,28 @@ section.content-section {
   margin-bottom: 10px;
   font-weight: 700;
   font-size: 15px;
-  color: #20284f;
+  color: #ffffff;
 }
 .skill-level {
   font-size: 12px;
   font-weight: 700;
-  color: #4355d5;
-  background: #eef2ff;
+  color: #67e8f9;
+  background: rgba(103, 232, 249, 0.15);
   padding: 3px 10px;
   border-radius: 20px;
+  border: 1px solid rgba(103, 232, 249, 0.25);
 }
 .skill-bar {
   width: 100%;
   height: 8px;
-  background: #e9ecf7;
+  background: rgba(255, 255, 255, 0.15);
   border-radius: 99px;
   overflow: hidden;
 }
 .skill-fill {
   height: 100%;
   border-radius: 99px;
-  background: linear-gradient(90deg, #4355d5, #6c7ef2);
+  background: linear-gradient(90deg, #38bdf8, #a855f7);
   transition: width 1s ease;
 }
 
