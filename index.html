@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Profil Biodata Saya - Moh Wahyu Sabi</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@700;800;900&display=swap" rel="stylesheet">
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css"
+    rel="stylesheet"
+    crossorigin="anonymous"
+  >
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="profile-shell">
+
+    <!-- SECTION 1: MENU -->
+    <nav class="navbar navbar-expand-md bg-white border-bottom px-4 px-md-5 py-3">
+      <a class="navbar-brand brand m-0 p-0" href="#header">MY PROFILE</a>
+      <button
+        class="navbar-toggler"
+        type="button"
+        data-bs-toggle="collapse"
+        data-bs-target="#mainNavbar"
+        aria-controls="mainNavbar"
+        aria-expanded="false"
+        aria-label="Buka navigasi"
+      >
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse justify-content-end" id="mainNavbar">
+        <ul class="navbar-nav gap-md-3 mt-2 mt-md-0">
+          <li class="nav-item"><a class="nav-link custom-nav-link" href="#header">Header</a></li>
+          <li class="nav-item"><a class="nav-link custom-nav-link" href="#biodata">Biodata</a></li>
+          <li class="nav-item"><a class="nav-link custom-nav-link" href="#skills">Skills</a></li>
+          <li class="nav-item"><a class="nav-link custom-nav-link" href="#portofolio">Portofolio</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <!-- SECTION 2: HEADER -->
+    <header id="header">
+      <div class="row align-items-center g-4">
+        <div class="col-lg-6">
+          <div class="hero-copy">
+            <div class="eyebrow">Selamat datang</div>
+            <h1>Halo, Saya Moh Wahyu Sabi</h1>
+            <!-- Efek Mengetik Otomatis -->
+            <div class="typing-wrapper">
+              <span id="typing-text"></span><span class="typing-cursor"></span>
+            </div>
+            <p>
+              Selamat datang di website profil pribadi saya.
+              Website ini berisi informasi singkat tentang diri saya,
+              pendidikan, keahlian, hobi, dan beberapa portofolio.
+            </p>
+            <!-- Tombol Aksi & Kontak Cepat -->
+            <div class="hero-actions">
+              <a class="button" href="#biodata">Pelajari Lebih Lanjut</a>
+              <a class="button-icon" href="mailto:sabiwahyu@gmail.com" title="Kirim Email" aria-label="Kirim Email">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+                  <path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/>
+                </svg>
+              </a>
+              <a class="button-icon" href="https://wa.me/6281234567890" target="_blank" rel="noopener" title="WhatsApp" aria-label="WhatsApp">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+                  <path d="M12.012 2c-5.525 0-10.012 4.487-10.012 10.012 0 1.763.456 3.483 1.325 5.011l-1.408 5.148 5.265-1.38c1.472.804 3.125 1.229 4.825 1.232 5.525 0 10.012-4.487 10.012-10.012 0-2.671-1.04-5.181-2.929-7.071s-4.402-2.934-7.078-2.934zm5.728 13.914c-.244.686-1.218 1.262-1.742 1.346-.475.076-1.096.14-1.714-.055-.386-.122-.884-.302-1.503-.564-2.634-1.114-4.331-3.791-4.463-3.966-.131-.175-1.066-1.417-1.066-2.703s.677-1.919.919-2.174c.242-.254.529-.319.704-.319.175 0 .349.001.502.008.163.007.382-.061.597.452.222.531.758 1.848.824 1.98.066.131.11.285.022.46-.088.175-.132.285-.262.437-.131.153-.275.342-.393.459-.131.131-.269.274-.116.536.153.262.679 1.118 1.456 1.81.997.888 1.836 1.163 2.098 1.294.262.131.415.11.568-.066.153-.175.655-.765.83-1.027.175-.262.349-.524.786-.612s.874.131 1.267-.044c.393-.175 1.743-.712 1.983-1.369z"/>
+                </svg>
+              </a>
+              <button
+                type="button"
+                class="button-icon"
+                data-bs-toggle="modal"
+                data-bs-target="#projectModal"
+                data-project-title="Web Profil & Landing Page Responsif"
+                data-project-desc="Tentang proyek: Di proyek pertama ini, saya menyusun halaman web profil pribadi yang responsif dengan menggabungkan struktur HTML5, gaya CSS kustom, dan komponen Bootstrap. Saya merancang alur halaman dari navigasi, bagian header, biodata, daftar skills, hingga portofolio agar informasi diri saya mudah dibaca."
+                data-project-img="proyek1.png"
+                data-project-alt="Gambar proyek pertama"
+                title="Lihat Detail Proyek"
+                aria-label="Lihat Detail Proyek"
+              >
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+                  <path d="M12 4.5C7 4.5 2.73 7.61 1 12c1.73 4.39 6 7.5 11 7.5s9.27-3.11 11-7.5c-1.73-4.39-6-7.5-11-7.5zM12 17c-2.76 0-5-2.24-5-5s2.24-5 5-5 5 2.24 5 5-2.24 5-5 5zm0-8c-1.66 0-3 1.34-3 3s1.34 3 3 3 3-1.34 3-3-1.34-3-3-3z"/>
+                </svg>
+              </button>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-6">
+          <div class="hero-visual">
+            <div class="tech-badge badge-html">
+              <svg viewBox="0 0 32 32" aria-hidden="true">
+                <path fill="#E44D26" d="M5.9 27.6L3.7 2.8h24.6l-2.2 24.8L16 30.4z"/>
+                <path fill="#F16529" d="M16 28.3l8.1-2.2 1.9-21.2H16z"/>
+                <path fill="#EBEBEB" d="M16 14h-4.1l-.3-3.2H16V7.7H8.2l.8 9.4H16zm0 8.2l-3.5-.9-.2-2.5H9.2l.4 4.9 6.4 1.8z"/>
+                <path fill="#FFF" d="M16 14v3.1h3.8l-.4 4.1-3.4.9v3.2l6.4-1.8.8-9.5zm0-6.3v3.1h7.5l.3-3.1z"/>
+              </svg>
+              <span>HTML</span>
+            </div>
+
+            <div class="tech-badge badge-css">
+              <svg viewBox="0 0 32 32" aria-hidden="true">
+                <path fill="#1572B6" d="M5.9 27.6L3.7 2.8h24.6l-2.2 24.8L16 30.4z"/>
+                <path fill="#33A9DC" d="M16 28.3l8.1-2.2 1.9-21.2H16z"/>
+                <path fill="#FFF" d="M16 13.8h4l.3-3.1H16V7.7h7.7l-.8 9.2H16z"/>
+                <path fill="#EBEBEB" d="M16 22.1l-3.5-.9-.2-2.5H9.2l.4 4.9 6.4 1.8zm0-8.3H8.6l.3 3.1H16z"/>
+                <path fill="#FFF" d="M19.7 16.9l-.4 4.3-3.3.9v3.2l6.3-1.8.5-6.6z"/>
+              </svg>
+              <span>CSS</span>
+            </div>
+
+            <div class="tech-badge badge-js">
+              <svg viewBox="0 0 32 32" aria-hidden="true">
+                <rect width="26" height="26" x="3" y="3" rx="4" fill="#F7DF1E"/>
+                <path fill="#1E1E1E" d="M17.3 22.3c.6 1 1.4 1.7 2.8 1.7 1.2 0 1.9-.6 1.9-1.4 0-1-.8-1.3-2.1-1.9l-.7-.3c-2.1-.9-3.4-2-3.4-4.3 0-2.1 1.6-3.8 4.2-3.8 1.8 0 3.1.6 4 2.3l-2.2 1.4c-.5-.9-1-1.2-1.8-1.2-.8 0-1.3.5-1.3 1.2 0 .9.5 1.2 1.8 1.8l.7.3c2.4 1 3.8 2.1 3.8 4.5 0 2.6-2 4-4.7 4-2.6 0-4.3-1.2-5.2-2.9zm-8.6.2c.4.8.8 1.4 1.8 1.4.9 0 1.5-.4 1.5-1.8v-9.6h2.8v9.7c0 2.9-1.7 4.3-4.2 4.3-2.3 0-3.6-1.2-4.2-2.6z"/>
+              </svg>
+              <span>JavaScript</span>
+            </div>
+
+            <div class="tech-badge badge-python">
+              <svg viewBox="0 0 32 32" aria-hidden="true">
+                <path fill="#3776AB" d="M15.9 3C10.5 3 10.9 5.3 10.9 5.3v2.4h5.1v.8H8.8S5.3 8.1 5.3 13.6s3 5.3 3 5.3h1.8v-2.6s-.1-3 3-3h5.1s2.9.1 2.9-2.8V5.9S21.5 3 15.9 3zm-2.8 1.7c.5 0 .9.4.9.9s-.4.9-.9.9-.9-.4-.9-.9.4-.9.9-.9z"/>
+                <path fill="#FFD43B" d="M16.1 29c5.4 0 5-2.3 5-2.3v-2.4H16v-.8h7.2s3.5.4 3.5-5.1-3-5.3-3-5.3h-1.8v2.6s.1 3-3 3h-5.1s-2.9-.1-2.9 2.8v4.6S10.5 29 16.1 29zm2.8-1.7c-.5 0-.9-.4-.9-.9s.4-.9.9-.9.9.4.9.9-.4.9-.9.9z"/>
+              </svg>
+              <span>Python</span>
+            </div>
+
+            <img class="hero-image"
+              src="Wahyu.jpeg"
+              alt="Foto profil saya">
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- SECTION 3: BIODATA -->
+    <section class="content-section reveal" id="biodata">
+      <h2 class="section-title">About Me</h2>
+      <p class="section-subtitle">Berikut adalah informasi singkat tentang diri saya.</p>
+
+      <div class="row g-3 biodata-grid">
+        <div class="col-md-4">
+          <div class="biodata-card">
+            <strong>Nama Lengkap</strong>Moh Wahyu Sabi
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="biodata-card">
+            <strong>Pendidikan</strong>MA ALHUDA GTLO
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="biodata-card">
+            <strong>Pekerjaan</strong>Fresh Graduate
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="biodata-card">
+            <strong>Kontak</strong>sabiwahyu@gmail.com
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="biodata-card">
+            <strong>Hobi</strong>Sport & Music
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="biodata-card">
+            <strong>Alamat</strong>Jakarta Timur, DKI Jakarta
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 4: SKILLS & TOOLS -->
+    <section class="content-section reveal" id="skills">
+      <h2 class="section-title">Skills & Tools</h2>
+      <p class="section-subtitle">Beberapa teknologi dan keahlian yang sedang saya kuasai dan kembangkan.</p>
+
+      <div class="row g-3 skills-grid">
+        <div class="col-md-6">
+          <div class="skill-card">
+            <div class="skill-header">
+              <span>HTML5 & CSS3</span>
+              <span class="skill-level">Menengah</span>
+            </div>
+            <div class="progress skill-bar">
+              <div class="progress-bar skill-fill" style="width: 85%;"></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6">
+          <div class="skill-card">
+            <div class="skill-header">
+              <span>JavaScript Dasar</span>
+              <span class="skill-level">Belajar Aktif</span>
+            </div>
+            <div class="progress skill-bar">
+              <div class="progress-bar skill-fill" style="width: 70%;"></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6">
+          <div class="skill-card">
+            <div class="skill-header">
+              <span>Python Programming</span>
+              <span class="skill-level">Belajar Aktif</span>
+            </div>
+            <div class="progress skill-bar">
+              <div class="progress-bar skill-fill" style="width: 75%;"></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6">
+          <div class="skill-card">
+            <div class="skill-header">
+              <span>Microsoft Office & Kerja Tim</span>
+              <span class="skill-level">Baik</span>
+            </div>
+            <div class="progress skill-bar">
+              <div class="progress-bar skill-fill" style="width: 88%;"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 5: PORTOFOLIO -->
+    <section class="content-section reveal" id="portofolio">
+      <h2 class="section-title">Portofolio</h2>
+      <p class="section-subtitle">Beberapa contoh karya dan proyek saya.</p>
+
+      <div class="row g-3 portfolio-grid">
+        <div class="col-md-4">
+          <div class="card h-100 portfolio-card">
+            <img class="project-image"
+              src="proyek1.png"
+              alt="Gambar proyek pertama">
+            <div class="project-info">
+              <h3>Web Profil & Landing Page Responsif</h3>
+              <p>Di proyek pertama ini, saya menyusun halaman web profil pribadi yang responsif dengan menggabungkan struktur HTML5, gaya CSS kustom, dan komponen Bootstrap...</p>
+              <button
+                type="button"
+                class="btn btn-sm btn-outline-primary mt-3"
+                data-bs-toggle="modal"
+                data-bs-target="#projectModal"
+                data-project-title="Web Profil & Landing Page Responsif"
+                data-project-desc="Di proyek pertama ini, saya menyusun halaman web profil pribadi yang responsif dengan menggabungkan struktur HTML5, gaya CSS kustom, dan komponen Bootstrap. Saya merancang alur halaman dari navigasi, bagian header, biodata, daftar skills, hingga portofolio agar informasi diri saya mudah dibaca."
+                data-project-img="proyek1.png"
+                data-project-alt="Gambar proyek pertama"
+              >
+                Detail Proyek
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="card h-100 portfolio-card">
+            <img class="project-image"
+              src="proyek2.png"
+              alt="Gambar proyek kedua">
+            <div class="project-info">
+              <h3>Widget Interaktif & Aplikasi Web Sederhana</h3>
+              <p>Di proyek kedua ini, saya menambahkan elemen interaktif pada halaman web menggunakan JavaScript dasar, seperti efek teks mengetik otomatis...</p>
+              <button
+                type="button"
+                class="btn btn-sm btn-outline-primary mt-3"
+                data-bs-toggle="modal"
+                data-bs-target="#projectModal"
+                data-project-title="Widget Interaktif & Aplikasi Web Sederhana"
+                data-project-desc="Di proyek kedua ini, saya menambahkan elemen interaktif pada halaman web menggunakan JavaScript dasar, seperti efek teks mengetik otomatis, animasi kemunculan saat scroll, dan sinkronisasi konten pop-up modal saat detail proyek dibuka."
+                data-project-img="proyek2.png"
+                data-project-alt="Gambar proyek kedua"
+              >
+                Detail Proyek
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="card h-100 portfolio-card">
+            <img class="project-image"
+              src="proyek3.png"
+              alt="Gambar proyek ketiga">
+            <div class="project-info">
+              <h3>Skrip Automasi & Pengolahan Data</h3>
+              <p>Di proyek ketiga ini, saya berfokus pada penulisan skrip Python dasar untuk melatih logika pemrograman dan pengolahan data sederhana...</p>
+              <button
+                type="button"
+                class="btn btn-sm btn-outline-primary mt-3"
+                data-bs-toggle="modal"
+                data-bs-target="#projectModal"
+                data-project-title="Skrip Automasi & Pengolahan Data"
+                data-project-desc="Di proyek ketiga ini, saya berfokus pada penulisan skrip Python dasar untuk melatih logika pemrograman dan pengolahan data sederhana, yang juga saya kaitkan dengan kebiasaan menjaga kerapian data dan dokumentasi kerja seperti di spreadsheet/Office."
+                data-project-img="proyek3.png"
+                data-project-alt="Gambar proyek ketiga"
+              >
+                Detail Proyek
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER DENGAN SOSIAL MEDIA -->
+    <footer>
+      <div class="social-links">
+        <a href="mailto:sabiwahyu@gmail.com">Email</a>
+        <a href="https://wa.me/6281234567890" target="_blank" rel="noopener">WhatsApp</a>
+        <a href="https://github.com/" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://linkedin.com/" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://instagram.com/" target="_blank" rel="noopener">Instagram</a>
+      </div>
+      &copy; 2026 Wahyu Sabi - Website Profil Pribadi
+    </footer>
+  </div>
+
+  <!-- POP-UP MODAL PROYEK -->
+  <div class="modal fade" id="projectModal" tabindex="-1" aria-labelledby="projectModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title" id="projectModalLabel">Detail Proyek</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Tutup"></button>
+        </div>
+        <div class="modal-body text-start">
+          <img
+            id="modalProjectImg"
+            src="proyek1.png"
+            alt="Gambar proyek"
+            class="img-fluid rounded mb-3 w-100"
+            style="max-height: 220px; object-fit: cover;"
+          >
+          <p id="modalProjectDesc" class="mb-0 text-secondary">Deskripsi singkat proyek pertama saya.</p>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Tutup</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script
+    src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"
+    crossorigin="anonymous"
+  ></script>
+
+  <!-- SCRIPT UNTUK TYPING EFFECT, SCROLL REVEAL & MODAL -->
+  <script>
+    // 1. Typing Effect
+    const roles = [
+      "Fresh Graduate",
+      "Web Developer Enthusiast",
+      "HTML, CSS & JS Learner",
+      "Python Programming Learner"
+    ];
+    const typingEl = document.getElementById("typing-text");
+    let roleIndex = 0;
+    let charIndex = 0;
+    let isDeleting = false;
+
+    function typeLoop() {
+      const currentWord = roles[roleIndex];
+      if (isDeleting) {
+        typingEl.textContent = currentWord.substring(0, charIndex - 1);
+        charIndex--;
+      } else {
+        typingEl.textContent = currentWord.substring(0, charIndex + 1);
+        charIndex++;
+      }
+
+      let speed = isDeleting ? 45 : 95;
+
+      if (!isDeleting && charIndex === currentWord.length) {
+        speed = 1600; // Jeda saat kata selesai diketik
+        isDeleting = true;
+      } else if (isDeleting && charIndex === 0) {
+        isDeleting = false;
+        roleIndex = (roleIndex + 1) % roles.length;
+        speed = 350;
+      }
+
+      setTimeout(typeLoop, speed);
+    }
+    typeLoop();
+
+    // 2. Scroll Reveal Effect
+    const revealElements = document.querySelectorAll(".reveal");
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("visible");
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12 });
+
+    revealElements.forEach((el) => observer.observe(el));
+
+    // 3. Sinkronisasi Isi Pop-Up Modal Saat Diklik
+    const projectModalEl = document.getElementById("projectModal");
+    if (projectModalEl) {
+      projectModalEl.addEventListener("show.bs.modal", (event) => {
+        const trigger = event.relatedTarget;
+        if (!trigger) return;
+        const title = trigger.getAttribute("data-project-title") || "Detail Proyek";
+        const desc = trigger.getAttribute("data-project-desc") || "";
+        const imgSrc = trigger.getAttribute("data-project-img") || "";
+        const imgAlt = trigger.getAttribute("data-project-alt") || title;
+
+        projectModalEl.querySelector("#projectModalLabel").textContent = title;
+        projectModalEl.querySelector("#modalProjectDesc").textContent = desc;
+        const modalImg = projectModalEl.querySelector("#modalProjectImg");
+        if (imgSrc) {
+          modalImg.src = imgSrc;
+          modalImg.alt = imgAlt;
+        }
+      });
+    }
+  </script>
+</body>
+</html>
